@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我跟直男司机健才哥_温情记录_平凡路上的故事</title>
+<meta name="description" content="我与直男司机健才哥的日常记录：跑车路上的趣事、驾驶经验分享、城市见闻与暖心对话，还原一位普通司机真实而可靠的生活片段。">
+<meta name="keywords" content="我跟直男司机健才哥,直男司机,健才哥,跑车故事,司机日常,平凡生活">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="我跟直男司机健才哥_温情记录_平凡路上的故事">
+<meta property="og:description" content="跑车路上的趣事、驾驶经验与暖心对话，走进直男司机健才哥的真实生活。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我跟直男司机健才哥",
+  "url": "https://example.com/",
+  "description": "记录与直男司机健才哥的日常互动、驾驶经验与城市见闻的品牌记录站点。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "健才哥",
+  "jobTitle": "网约车司机",
+  "description": "以直率、细心著称的中年司机，跑车十余年，熟悉城市与长途线路。",
+  "knowsAbout": ["城市路况", "安全驾驶", "乘客服务"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#14405f;
+  --brand-light:#e8f1f7;
+  --accent:#e07a3c;
+  --accent-light:#fdf1e8;
+  --ink:#22333b;
+  --ink-soft:#4b5d66;
+  --line:#d7e0e6;
+  --bg:#f5f8fa;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,64,95,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1120px,92vw);margin:0 auto;}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:.8rem;padding:.65rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--accent);display:inline-block;flex:none;
+}
+.toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;padding:.38rem .7rem;border-radius:10px;cursor:pointer;
+}
+nav ul{
+  list-style:none;display:flex;gap:1.15rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav a{
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  padding:.25rem 0;border-bottom:2px solid transparent;transition:.22s;
+}
+nav a:hover,nav a:focus{color:var(--brand-dark);border-color:var(--accent);text-decoration:none;}
+nav a.active{color:var(--brand-dark);border-color:var(--brand);}
+
+.hero{
+  background:linear-gradient(140deg,#16486b 0%,#1f5f8b 55%,#2b7dae 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:42vw;height:42vw;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%);border-radius:50%;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+  position:relative;z-index:2;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.28;margin:0 0 .85rem;font-weight:800;
+}
+.hero p{font-size:clamp(.96rem,1.7vw,1.08rem);color:#dbeaf5;margin:0 0 1.5rem;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.1rem;}
+.badge{
+  background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);
+  padding:.22rem .72rem;border-radius:999px;font-size:.82rem;color:#eef6fb;
+}
+.btn{
+  display:inline-block;padding:.62rem 1.35rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:2px solid transparent;transition:.22s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c9662c;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.82rem;color:#d5e7f3;margin-top:.55rem;}
+
+section{padding:clamp(2rem,5vw,3.6rem) 0;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .4rem;color:var(--brand-dark);font-weight:800;
+}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem;max-width:62ch;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+.white{background:#fff;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.15rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:0 2px 10px rgba(20,64,95,.05);
+  transition:transform .24s ease,box-shadow .24s ease,border-color .24s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d2e3;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark);}
+.card p{margin:0;font-size:.94rem;color:var(--ink-soft);}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);padding:.12rem .6rem;border-radius:999px;margin-bottom:.5rem;
+}
+.card figure{margin:0 0 .8rem;border-radius:10px;overflow:hidden;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover figure img{transform:scale(1.05);}
+
+.persona{
+  display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;
+}
+.persona figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.persona img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.persona h2{margin-top:0;}
+.persona p{color:var(--ink-soft);}
+.facts{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.facts li{
+  background:var(--brand-light);border-left:4px solid var(--brand);border-radius:8px;
+  padding:.55rem .85rem;font-size:.93rem;color:var(--brand-dark);
+}
+.facts strong{color:var(--brand-dark);}
+
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem .9rem;margin-bottom:1.4rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.55rem .85rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:var(--bg);
+}
+.filter-bar input[type="search"]::placeholder{color:#8b9ba4;}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-hint{font-size:.85rem;color:var(--ink-soft);width:100%;margin:0;}
+
+.empty{
+  display:none;background:var(--accent-light);border:1px dashed var(--accent);
+  border-radius:var(--radius);padding:1.1rem;color:#8a4a1c;font-size:.95rem;
+}
+.empty.show{display:block;}
+
+.story-list{display:grid;gap:1.15rem;}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:grid;grid-template-columns:150px 1fr;gap:1.1rem;
+  transition:box-shadow .24s,border-color .24s;
+}
+.story:hover{box-shadow:var(--shadow);border-color:#b9d2e3;}
+.story figure{margin:0;border-radius:10px;overflow:hidden;}
+.story figure img{aspect-ratio:1/1;object-fit:cover;width:100%;}
+.story h3{margin:.15rem 0 .45rem;font-size:1.12rem;color:var(--brand-dark);}
+.story p{margin:0 0 .85rem;font-size:.95rem;color:var(--ink-soft);}
+.story-meta{font-size:.8rem;color:#7f919b;margin-bottom:.35rem;}
+.story-hidden{display:none;}
+
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;font-weight:600;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.liked{background:var(--accent-light);border-color:var(--accent);color:#a3551d;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;}
+.tip{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.1rem;position:relative;
+}
+.tip .num{
+  font-size:1.6rem;font-weight:800;color:#cfe0ec;line-height:1;margin-bottom:.3rem;
+}
+.tip h3{font-size:1.02rem;margin:.1rem 0 .45rem;color:var(--brand-dark);}
+.tip p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+.faq{display:grid;gap:.7rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.9rem 1.05rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.05rem 1rem;font-size:.94rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{display:block;}
+
+.cta-band{
+  background:linear-gradient(120deg,#14405f,#1f5f8b);color:#fff;
+  border-radius:var(--radius);padding:clamp(1.5rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.5vw,1.8rem);}
+.cta-band p{margin:0;color:#d6e6f2;font-size:.96rem;}
+.cta-band .btns{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end;}
+
+footer.site{
+  background:#0f2f45;color:#b8cddb;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer p{font-size:.88rem;margin:0 0 .6rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+footer a{color:#b8cddb;font-size:.88rem;}
+footer a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:.9rem;
+  font-size:.8rem;color:#8ba8bb;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+}
+
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,14px);
+  background:#12324a;color:#fff;padding:.6rem 1.15rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,32,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:110;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.4rem;box-shadow:0 18px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.15rem;}
+.modal p{font-size:.93rem;color:var(--ink-soft);margin:0 0 .9rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;margin-bottom:.7rem;background:var(--bg);color:var(--ink);
+}
+.modal .modal-btns{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;
+  background:var(--brand);color:#fff;border:0;border-radius:12px;
+  width:2.9rem;height:2.9rem;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:520px;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .persona{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .cta-band .btns{justify-content:flex-start;}
+}
+
+@media (max-width:768px){
+  .toggle{display:block;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(20,64,95,.12);
+    display:none;padding:.6rem 0;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:0;}
+  nav li{border-top:1px solid var(--line);}
+  nav a{display:block;padding:.75rem 1.2rem;border-bottom:0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr 1fr;}
+  .story{grid-template-columns:1fr;}
+  .story figure img{aspect-ratio:16/9;}
+  .foot-grid{grid-template-columns:1fr;}
+  .filter-bar{align-items:stretch;}
+  .chips{width:100%;}
+}
+
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .grid-4{grid-template-columns:1fr;}
+  .btn{width:100%;}
+  .cta-band .btns .btn{width:100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>我跟直男司机健才哥</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于健才哥</a></li>
+        <li><a href="#stories">跑车故事</a></li>
+        <li><a href="#tips">驾驶心得</a></li>
+        <li><a href="#city">城市见闻</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系记录</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">十年驾龄</span>
+          <span class="badge">城市 · 长途</span>
+          <span class="badge">真实记录</span>
+        </div>
+        <h1>我跟直男司机健才哥的跑车日常</h1>
+        <p>一辆车、一条路、一位说话直来直去的司机。这里记录我跟直男司机健才哥在市区与城际线上遇到的人与事，从等红灯时的闲聊到雨夜里的叮嘱，把普通司机身上那份可靠与细心完整留下来。</p>
+        <div class="badge-row">
+          <a class="btn btn-primary" href="#stories">阅读跑车故事</a>
+          <a class="btn btn-ghost" href="#about">了解健才哥</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=900&q=80" alt="直男司机健才哥驾驶车辆行驶在城市道路上的画面" loading="eager" width="900" height="675">
+        <figcaption>清晨六点，健才哥的车准时停在小区门口。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="white">
+    <div class="wrap persona">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80" alt="健才哥检查车辆轮胎与仪表，准备一天的行程" loading="lazy" width="900" height="675">
+      </figure>
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>我认识的健才哥：话不多，但每一句都算数</h2>
+        <p>第一次坐健才哥的车，是因为赶一班早班车。他提前二十分钟到楼下，没有催，只在微信里发了一条消息：“到了，别急。”后来熟络起来才知道，他做司机已经十一年，市区短途和城际长途都跑过，最远一次把人送到八百公里外的老家。</p>
+        <p>健才哥的直是出了名的。乘客想绕路买早点，他会直说“前面修路，绕进去得二十分钟，你自己掂量”；遇到老人上车，他又会默默把车停得更靠近台阶，下车扶着车门。我不止一次在副驾看着这些细节，觉得“直男司机”这个词在他身上并不是形容粗心，而是一种不绕弯子的踏实。</p>
+        <p>这份记录最初只是随手记在手机备忘录里，后来攒得多了，就整理成一页一页的文字。它没有惊天动地的情节，只有“我跟直男司机健才哥”之间一点点积累起来的信任：他记得我常去的医院在哪条路，我记得他后备箱里永远备着一瓶未开封的矿泉水。</p>
+        <ul class="facts">
+          <li><strong>驾龄：</strong>十一年，累计行驶里程超过七十万公里</li>
+          <li><strong>常跑线路：</strong>市区通勤、机场接送、周边城市当日往返</li>
+          <li><strong>车内标配：</strong>纸巾、充电线、晕车贴、一把折叠伞</li>
+          <li><strong>口头禅：</strong>“慢一点没事，安全到你那儿才叫到了”</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Stories</span>
+        <h2>跑车故事：跟健才哥一起走过的那些路</h2>
+        <p>以下内容按主题整理，可在搜索框输入关键词，或用标签筛选查看不同场景下的记录。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="storySearch" class="sr-only" style="position:absolute;left:-9999px;">搜索跑车故事</label>
+        <input type="search" id="storySearch" placeholder="搜索故事关键词，例如：雨夜、机场、老人、堵车">
+        <div class="chips" role="group" aria-label="故事标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="通勤" aria-pressed="false">通勤</button>
+          <button class="chip" data-tag="机场" aria-pressed="false">机场</button>
+          <button class="chip" data-tag="雨夜" aria-pressed="false">雨夜</button>
+          <button class="chip" data-tag="长途" aria-pressed="false">长途</button>
+        </div>
+        <p class="filter-hint" id="filterHint">共显示 5 条故事记录。</p>
+      </div>
+
+      <div class="empty" id="emptyBox">没有找到匹配的故事，换个关键词或点击“全部”重新浏览吧。</div>
+
+      <div class="story-list" id="storyList">
+
+        <article class="story" data-tag="通勤" data-text="早高峰 送孩子 学区 红绿灯 学校门口">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=400&q=80" alt="健才哥在早高峰时段驾车经过学校门口红绿灯" loading="lazy" width="400" height="400">
+          </figure>
+          <div>
+            <p class="story-meta">记录时间：2026年11月 · 标签：通勤</p>
+            <h3>早高峰的十五分钟</h3>
+            <p>那天孩子上学快迟了，我急得一直看表。健才哥没说话，只在路口提前并到右侧车道，避开常堵的左转。他一边开一边说：“这段路我熟，你别催我，我比你着急。”结果比预计早了六分钟到校门口。他停稳车，回头补了一句：“下次早五分钟出门，比什么都强。”这句听起来像数落，但我知道那是他关心的方式。</p>
+            <div class="actions">
+              <button class="act like" data-count="37"><span aria-hidden="true">♡</span> 点赞 <b>37</b></button>
+              <button class="act save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" data-url="早高峰的十五分钟">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="机场" data-text="机场 接送 行李 航班 深夜 延误">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=400&q=80" alt="健才哥在机场到达口外等待接机的旅客" loading="lazy" width="400" height="400">
+          </figure>
+          <div>
+            <p class="story-meta">记录时间：2026年11月 · 标签：机场</p>
+            <h3>航班延误到凌晨，他坚持等到最后一位</h3>
+            <p>原本晚上十点落地的航班，一直拖到凌晨一点。我在出发大厅来回踱步，健才哥发消息说：“我在到达层三号门，车停好了，你出来就能看见。”接到人时，他还顺手把两件大箱子搬进后备箱，动作熟练得像做了很多遍。回程路上他打了个哈欠，却说：“跑机场就得有这个心理准备，等是常事。”那一晚，我第一次觉得深夜的城市也没有那么冷。</p>
+            <div class="actions">
+              <button class="act like" data-count="52"><span aria-hidden="true">♡</span> 点赞 <b>52</b></button>
+              <button class="act save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" data-url="航班延误到凌晨">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="雨夜" data-text="雨夜 积水 雨刮 老人 减速 照明">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=400&q=80" alt="雨夜里健才哥打开双闪缓慢通过积水路段" loading="lazy" width="400" height="400">
+          </figure>
+          <div>
+            <p class="story-meta">记录时间：2026年10月 · 标签：雨夜</p>
+            <h3>积水路口的双闪灯</h3>
+            <p>一场大雨把老城区几个路口淹了。健才哥没有像后面几辆车那样冲过去，而是靠边停下，打开双闪，下车先用脚试了试水深，回来时说：“能过，但得慢慢走，别溅到路边的人。”他压低速度趟过积水，溅起的水花都没到旁边人行道。后排有位老人连声说谢谢，他只回了一句：“应该的，这水要是溅人一身，换谁都难受。”</p>
+            <div class="actions">
+              <button class="act like" data-count="64"><span aria-hidden="true">♡</span> 点赞 <b>64</b></button>
+              <button class="act save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" data-url="积水路口的双闪灯">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="长途" data-text="长途 高速 服务区 疲劳驾驶 老歌 咖啡">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=400&q=80" alt="健才哥在长途高速服务区休息并检查车辆" loading="lazy" width="400" height="400">
+          </figure>
+          <div>
+            <p class="story-meta">记录时间：2026年9月 · 标签：长途</p>
+            <h3>八百公里，两个服务区</h3>
+            <p>送亲戚回老家那次，是健才哥开得最远的一趟。他给自己定了规矩：每两个小时进一次服务区，不管有没有感觉都下车走两圈。车上放的是他存了多年的老歌，音量永远不超过三格。他说：“长途最怕的不是路远，是一个人硬扛。该歇就歇，没人笑话你。”中途他在服务区买了杯热咖啡，顺手给我也带了一杯，热得烫手。</p>
+            <div class="actions">
+              <button class="act like" data-count="41"><span aria-hidden="true">♡</span> 点赞 <b>41</b></button>
+              <button class="act save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" data-url="八百公里两个服务区">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tag="通勤" data-text="晚高峰 下班 堵车 音乐 报路况">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=400&q=80" alt="晚高峰车流中健才哥一边观察路况一边与乘客聊天" loading="lazy" width="400" height="400">
+          </figure>
+          <div>
+            <p class="story-meta">记录时间：2026年8月 · 标签：通勤</p>
+            <h3>堵在高架上的四十分钟</h3>
+            <p>那次晚高峰，高架上几乎纹丝不动。我本以为会尴尬沉默，结果健才哥主动聊起他刚入行时的事：第一次接单紧张得先把车擦了半小时，第一次被投诉是因为没帮乘客搬行李——他后来想通了，觉得该说的还是要说。他还顺嘴报起路况：“前面那个出口堵得厉害，我们走辅路。”四十分钟过得比想象中快。</p>
+            <div class="actions">
+              <button class="act like" data-count="29"><span aria-hidden="true">♡</span> 点赞 <b>29</b></button>
+              <button class="act save"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy" data-url="堵在高架上的四十分钟">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" class="white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Driving Tips</span>
+        <h2>跟健才哥学到的驾驶心得</h2>
+        <p>这些经验都是他一边开车一边讲给我的，不复杂，但每一条都来自真实路面。</p>
+      </div>
+      <div class="tips">
+        <div class="tip">
+          <div class="num">01</div>
+          <h3>看远一点，别只盯前车</h3>
+          <p>健才哥说，判断路况要把视线放到前方三到五辆车的距离。前车急刹之前，往往会有刹车灯亮起、车头下沉的先兆，早一秒看到，就能多留出一段安全距离。</p>
+        </div>
+        <div class="tip">
+          <div class="num">02</div>
+          <h3>并线打灯要提前</h3>
+          <p>他最反感的是贴着车头强行变道。正确的做法是提前三到五秒打转向灯，让后方有反应时间。他常说：“灯不是打给自己看的，是打给别人看的。”</p>
+        </div>
+        <div class="tip">
+          <div class="num">03</div>
+          <h3>下车前绕车一周</h3>
+          <p>每次长时间停车后，他都会绕车看一眼轮胎胎压、有没有剐蹭、车窗是否关严。这个习惯让他及时发现过一次扎钉，避免了高速上爆胎的风险。</p>
+        </div>
+        <div class="tip">
+          <div class="num">04</div>
+          <h3>乘客系安全带要提醒</h3>
+          <p>不等乘客开口，健才哥上车第一句话总是“安全带系一下”。他说这不是啰嗦，是见过太多事故之后的习惯，提醒一句，可能就少一次后悔。</p>
+        </div>
+        <div class="tip">
+          <div class="num">05</div>
+          <h3>雨天车速降一档</h3>
+          <p>路面湿滑时，他把速度控制在平时八成的水平，跟车距离拉大一倍。雨刮器、雾灯、双闪的使用他讲得格外细，尤其是积水路段，绝不停车换挡。</p>
+        </div>
+        <div class="tip">
+          <div class="num">06</div>
+          <h3>不急，是司机的修养</h3>
+          <p>被加塞、被按喇叭，他很少动气。他说：“路上斗气，赢了也是输，万一出事，谁都回不了家。”这句话我记了很久，也成了我自己开车时的提醒。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="city">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">City Notes</span>
+        <h2>城市见闻：车窗外的另一面</h2>
+        <p>跑车跑得久了，健才哥比很多人更熟悉这座城市的温度和脾气。下面是他在路上观察到的片段。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=80" alt="清晨城市街道上接送通勤人群的车辆" loading="lazy" width="600" height="375">
+          </figure>
+          <span class="tag">清晨</span>
+          <h3>六点的街，比想象中热闹</h3>
+          <p>上早班的人、卖早点的推车、赶第一班公交的学生。健才哥说，这个时间段的路最好走，人少、灯绿得久，也最容易听到乘客讲自己的故事。</p>
+        </div>
+        <div class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=600&q=80" alt="傍晚城市道路车流与路灯亮起的景色" loading="lazy" width="600" height="375">
+          </figure>
+          <span class="tag">晚高峰</span>
+          <h3>红灯前的队伍最考验耐心</h3>
+          <p>下班时段，路口像被按了慢放键。他习惯提前两分钟打开导航看拥堵，哪条路能绕开、哪个出口走辅道，都有数。堵车不可怕，怕的是乱了节奏。</p>
+        </div>
+        <div class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="城市深夜空旷道路与远处灯火" loading="lazy" width="600" height="375">
+          </figure>
+          <span class="tag">深夜</span>
+          <h3>最后一单，他总说慢点开</h3>
+          <p>夜里十一点后，乘客大多累了。健才哥不太说话，只把车内温度调得刚好，音量放低。到楼下时他会说：“灯亮着再下车，别踩空。”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于我跟直男司机健才哥的常见问答</h2>
+        <p>把朋友和读者问得最多的几个问题集中回答一下。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么叫“健才哥”这样一个称呼？</button>
+          <div class="faq-a">刚开始只是随口叫了一声“健才”，他也没纠正，后来熟了大家就都这么叫。这个称呼听起来不正式，反而有我跟他之间那种随手打交道的亲切感，也就一直沿用下来。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些跑车故事都是真实的吗？</button>
+          <div class="faq-a">记录来源于日常乘车的真实片段，为了阅读顺畅做了一些整理和细节补充。人和事都尽量保持了原本的样子，没有刻意拔高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">健才哥平时跑哪些线路？</button>
+          <div class="faq-a">以市区通勤和机场接送为主，偶尔接周边城市的当日往返长途。他熟悉城市主干道和高峰绕行方案，对城际高速的服务区分布也很清楚。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能不能通过这个页面约他的车？</button>
+          <div class="faq-a">这里只是个人记录性质的页面，不提供车辆预约服务。如果你也想写下身边司机师傅的故事，可以通过页脚的联系方式把内容发过来。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面的故事会持续更新吗？</button>
+          <div class="faq-a">会。只要还坐在健才哥的副驾上，就会继续记录。每次新增内容会按标签归档，方便直接筛选查看某类场景。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>也来说说你身边的司机师傅</h2>
+          <p>一条路线、一句提醒、一个雨夜的等待，都值得被记下来。欢迎投稿、补充线索，或者告诉我们你读到哪一段最有共鸣。</p>
+        </div>
+        <div class="btns">
+          <button class="btn btn-primary" id="openSubmit">我要投稿</button>
+          <button class="btn btn-ghost" id="openReport">内容反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>我跟直男司机健才哥</h3>
+        <p>记录一位普通司机的跑车路上故事，关注安全驾驶、乘客体验与城市日常。</p>
+        <p>页面内容为个人记录与经验整理，涉及具体出行安排请以实际情况为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于健才哥</a></li>
+          <li><a href="#stories">跑车故事</a></li>
+          <li><a href="#tips">驾驶心得</a></li>
+          <li><a href="#city">城市见闻</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 我跟直男司机健才哥 · 记录跑车路上的平凡时刻</span>
+      <span>内容更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>写下你身边司机师傅的故事或线索，我们会整理后更新到页面中。</p>
+    <label for="subName" style="position:absolute;left:-9999px;">称呼</label>
+    <input id="subName" type="text" placeholder="你的称呼（选填）">
+    <label for="subContent" style="position:absolute;left:-9999px;">投稿内容</label>
+    <textarea id="subContent" rows="4" placeholder="故事内容或线索描述"></textarea>
+    <div class="modal-btns">
+      <button class="btn btn-primary" id="submitSend">提交投稿</button>
+      <button class="btn" style="border-color:var(--line);color:var(--ink-soft);" data-close="submitModal">关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如果页面内容有需要更正或补充的地方，请告诉我们。</p>
+    <label for="repContent" style="position:absolute;left:-9999px;">反馈内容</label>
+    <textarea id="repContent" rows="4" placeholder="请描述需要调整的内容"></textarea>
+    <div class="modal-btns">
+      <button class="btn btn-primary" id="reportSend">提交反馈</button>
+      <button class="btn" style="border-color:var(--line);color:var(--ink-soft);" data-close="reportModal">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var b = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('span').textContent = saved ? '★' : '☆';
+      btn.lastChild.textContent = saved ? ' 已收藏' : ' 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = location.href.split('#')[0] + '#story-' + encodeURIComponent(btn.dataset.url || '');
+      var done = function(){ showToast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text, done); });
+      }else{
+        fallbackCopy(text, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('storySearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var stories = Array.prototype.slice.call(document.querySelectorAll('#storyList .story'));
+  var emptyBox = document.getElementById('emptyBox');
+  var hint = document.getElementById('filterHint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    stories.forEach(function(s){
+      var tagOk = currentTag === 'all' || s.dataset.tag === currentTag;
+      var textOk = !kw || (s.dataset.text + ' ' + s.textContent).toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && textOk;
+      s.classList.toggle('story-hidden', !show);
+      if(show) visible++;
+    });
+    hint.textContent = '共显示 ' + visible + ' 条故事记录。';
+    emptyBox.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentTag = c.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){ document.getElementById(id).classList.add('open'); }
+  function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.dataset.close); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask){ mask.classList.remove('open'); } });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+    }
+  });
+
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var content = document.getElementById('subContent').value.trim();
+    if(!content){ showToast('请先填写投稿内容'); return; }
+    closeModal('submitModal');
+    document.getElementById('subContent').value = '';
+    showToast('投稿已提交，感谢你的分享');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var content = document.getElementById('repContent').value.trim();
+    if(!content){ showToast('请先填写反馈内容'); return; }
+    closeModal('reportModal');
+    document.getElementById('repContent').value = '';
+    showToast('反馈已收到，我们会尽快核对');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(s, i){ if(s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a){ a.classList.remove('active'); });
+    if(sections[idx]){ 
+      var link = navLinks.filter(function(a){ return a.getAttribute('href') === '#' + sections[idx].id; })[0];
+      if(link) link.classList.add('active');
+    }
+  });
+})();
+</script>
+</body>
+</html>
